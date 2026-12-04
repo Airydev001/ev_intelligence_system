@@ -1,0 +1,3 @@
+record,reason
+"{'battery_id': 'B0007', 'voltage': '', 'temperature': '28', 'capacity': '1.75'}",could not convert string to float: ''
+"{'battery_id': 'B0018', 'voltage': '4.0', 'temperature': '-100', 'capacity': '1.65'}",Suspicious temperature
