@@ -1,2 +1,5 @@
 2026-12-05 11:20:48,334 - INFO - EV Battery Intelligence Platform started
 2026-12-05 11:20:48,334 - WARNING - Test warning message
+2026-12-05 14:13:00,362 - INFO - Pipeline started
+2026-12-05 14:13:00,362 - WARNING - Some records were rejected
+2026-12-05 14:13:00,363 - ERROR - Database connection failed
