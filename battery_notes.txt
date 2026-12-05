@@ -1,0 +1,2 @@
+Learning Linux for Data Engineering
+Working on EV battery data pipelines
