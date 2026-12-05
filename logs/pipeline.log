@@ -3,3 +3,4 @@
 2026-12-05 14:13:00,362 - INFO - Pipeline started
 2026-12-05 14:13:00,362 - WARNING - Some records were rejected
 2026-12-05 14:13:00,363 - ERROR - Database connection failed
+2026-12-05 15:09:02,884 - INFO - API request successful
